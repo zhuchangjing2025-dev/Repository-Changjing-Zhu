@@ -4,5 +4,5 @@
 * lemon
 * salt
 ## Instructions
-eat it
 nice partner
+* put one avocado into bowl
